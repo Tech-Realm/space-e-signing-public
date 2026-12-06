@@ -1,0 +1,8 @@
+checks:
+  - name: fixture
+    run: "mkdir -p outcome/out && python3 code/make_fixture.py outcome/out/in.pdf 'Service agreement (test)'"
+  - name: add-field
+    run: "python3 code/add_sig_field.py outcome/out/in.pdf outcome/out/fields.pdf --name Client --rect 72,100,272,150"
+  - name: listed-unsigned
+    run: "python3 code/list_sig_fields.py outcome/out/fields.pdf"
+    expect_regex: "\"name\": \"Client\", \"signed\": false"

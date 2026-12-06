@@ -1,0 +1,87 @@
+{
+  "1.0.0": {
+    "at": "2026-12-04",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 0.67
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T10:11:39",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "local-pypdf",
+        "run": "r_9a3e427a28",
+        "secs": 0.43
+      },
+      {
+        "at": "2026-12-04T17:56:55",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "local-pypdf",
+        "run": "r_0703212f2f",
+        "secs": 0.55
+      },
+      {
+        "at": "2026-12-04T17:56:56",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "local-pypdf",
+        "run": "r_cef17701e9",
+        "secs": 0.89
+      },
+      {
+        "at": "2026-12-04T17:56:57",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "local-pypdf",
+        "run": "r_17936bc450",
+        "secs": 1.09
+      },
+      {
+        "at": "2026-12-04T18:08:40",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "local-pypdf",
+        "run": "r_08327a7eff",
+        "secs": 0.55
+      },
+      {
+        "at": "2026-12-04T18:08:40",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "local-pypdf",
+        "run": "r_1907723dec",
+        "secs": 0.57
+      },
+      {
+        "at": "2026-12-04T18:08:41",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "local-pypdf",
+        "run": "r_452aaf1d6f",
+        "secs": 0.61
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 4,
+    "reliability": {
+      "ok": 7,
+      "total": 7
+    },
+    "route": "local-pypdf",
+    "run": "r_452aaf1d6f",
+    "secs": 0.61,
+    "total": 4
+  }
+}

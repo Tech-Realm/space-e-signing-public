@@ -1,0 +1,9 @@
+checks:
+  - name: fixture
+    run: "mkdir -p outcome/out && python3 code/make_fixture.py outcome/out/in.pdf 'Service agreement (test)'"
+  - name: stamp
+    run: "python3 code/stamp_signature.py outcome/out/in.pdf outcome/out/signed.pdf --name 'Test Signer' --date 2026-12-01 --doc-id EX-001"
+    timeout: 120
+  - name: text-present
+    run: "pdftotext outcome/out/signed.pdf - | tr -s ' \\n' ' '"
+    expect_regex: "Signed electronically by Test Signer on 2026-12-01"

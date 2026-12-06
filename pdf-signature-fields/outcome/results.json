@@ -1,0 +1,87 @@
+{
+  "1.0.0": {
+    "at": "2026-12-04",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 1.52
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T10:11:39",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "self-hosted-esign",
+        "run": "r_4ef45f99a1",
+        "secs": 0.62
+      },
+      {
+        "at": "2026-12-04T17:56:59",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "self-hosted-esign",
+        "run": "r_49381406b6",
+        "secs": 1.54
+      },
+      {
+        "at": "2026-12-04T17:57:00",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "self-hosted-esign",
+        "run": "r_71fc589401",
+        "secs": 1.22
+      },
+      {
+        "at": "2026-12-04T17:57:02",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "self-hosted-esign",
+        "run": "r_2a708ecb6f",
+        "secs": 1.71
+      },
+      {
+        "at": "2026-12-04T18:08:43",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "self-hosted-esign",
+        "run": "r_d87b3d0051",
+        "secs": 1.95
+      },
+      {
+        "at": "2026-12-04T18:08:45",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "self-hosted-esign",
+        "run": "r_d00bd8d9c9",
+        "secs": 1.97
+      },
+      {
+        "at": "2026-12-04T18:08:47",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "self-hosted-esign",
+        "run": "r_1365ce4ea7",
+        "secs": 1.65
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 3,
+    "reliability": {
+      "ok": 7,
+      "total": 7
+    },
+    "route": "self-hosted-esign",
+    "run": "r_1365ce4ea7",
+    "secs": 1.65,
+    "total": 3
+  }
+}

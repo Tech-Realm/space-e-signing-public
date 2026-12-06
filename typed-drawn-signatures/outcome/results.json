@@ -1,0 +1,87 @@
+{
+  "1.0.0": {
+    "at": "2026-12-04",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 6.06
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T10:11:50",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "self-hosted-esign",
+        "run": "r_a7713c9d82",
+        "secs": 10.26
+      },
+      {
+        "at": "2026-12-04T17:57:02",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "self-hosted-esign",
+        "run": "r_84d4807284",
+        "secs": 3.95
+      },
+      {
+        "at": "2026-12-04T17:57:11",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "self-hosted-esign",
+        "run": "r_c240e1452c",
+        "secs": 9.18
+      },
+      {
+        "at": "2026-12-04T17:57:16",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "self-hosted-esign",
+        "run": "r_4c5e4a03ca",
+        "secs": 4.9
+      },
+      {
+        "at": "2026-12-04T18:08:53",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "self-hosted-esign",
+        "run": "r_0b1f48707d",
+        "secs": 6.13
+      },
+      {
+        "at": "2026-12-04T18:08:58",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "self-hosted-esign",
+        "run": "r_b0bfb82dda",
+        "secs": 4.65
+      },
+      {
+        "at": "2026-12-04T18:09:01",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "self-hosted-esign",
+        "run": "r_ebac37186f",
+        "secs": 3.33
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 3,
+    "reliability": {
+      "ok": 7,
+      "total": 7
+    },
+    "route": "self-hosted-esign",
+    "run": "r_ebac37186f",
+    "secs": 3.33,
+    "total": 3
+  }
+}
