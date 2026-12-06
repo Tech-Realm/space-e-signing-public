@@ -16,7 +16,7 @@ A visibly signed PDF where the mark, signer name and date sit exactly in the sig
 
 - Script fonts differ per OS; the drawn PNG is identical everywhere.
 - Coordinates are from the bottom-left in points.
-- E-signature law differs by country (US ESIGN Act/UETA, EU eIDAS, Pakistan Electronic Transactions Ordinance 2002): a typed or drawn mark plus consent and an audit trail is a simple electronic signature; higher assurance needs certificate-based (PAdES) signatures. Confirm what the counterparty or court needs.
+- E-signature law differs by country (US ESIGN Act/UETA, EU eIDAS): a typed or drawn mark plus consent and an audit trail is a simple electronic signature; higher assurance needs certificate-based (PAdES) signatures. Confirm what the counterparty or court needs.
 
 ## Don'ts
 

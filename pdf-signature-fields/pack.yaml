@@ -9,7 +9,7 @@ rights: "Our own spec and code, MIT; written from public specs/docs"
 status: untested
 proven: false
 public_candidate: true
-note: "E-signature law differs by country (US ESIGN Act/UETA, EU eIDAS, Pakistan Electronic Transactions Ordinance 2002): a typed or drawn mark plus consent and an audit trail is a simple electronic signature; higher assurance needs certificate-based (PAdES) signatures. Confirm what the counterparty or court needs."
+note: "E-signature law differs by country (US ESIGN Act/UETA, EU eIDAS): a typed or drawn mark plus consent and an audit trail is a simple electronic signature; higher assurance needs certificate-based (PAdES) signatures. Confirm what the counterparty or court needs."
 routes:
   - id: local-pypdf
     cost: local
